@@ -1,0 +1,6 @@
+{
+  "name": "FerroStruct — Concrete Design Studio",
+  "description": "Interactive 3D reinforced concrete structural design studio with real-time ACI 318 capacity checks, exploded rebar cages, and stress visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
